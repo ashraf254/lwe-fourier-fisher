@@ -1,4 +1,4 @@
-# When Do Machine-Learning Attacks on LWE Succeed? — code & data
+# Predicting the Success of Machine-Learning Attacks on Sparse-Secret LWE — code & data
 
 Code and raw results for the paper by Ashraf A. Mohamed (Cairo University / ElSewedy University of Technology): a Fourier–Fisher theory of ML attacks on sparse-secret LWE, plus the PEEL and CIRC attacks.
 
