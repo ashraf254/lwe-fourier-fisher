@@ -12,14 +12,17 @@ plt.rcParams.update({"font.size": 9, "axes.spines.top": False, "axes.spines.righ
                      "axes.edgecolor": "#666666", "axes.labelcolor": "#191919", "xtick.color": "#666666",
                      "ytick.color": "#666666", "legend.frameon": False, "lines.linewidth": 2, "savefig.dpi": 300})
 ph = json.load(open("res_phase.json")); sc = json.load(open("res_scaling.json"))
+ph2 = json.load(open("res_phase2.json"))  # 100-trial grid for calibration
 bk = json.load(open("res_bkz.json")); nn = json.load(open("res_nn.json"))
 
 # ---------------- Fig 1: calibration
 fig, ax = plt.subplots(1, 2, figsize=(7.2, 3.3))
-for meth, key in [("LIN", "LIN1"), ("SCORE", "SCORE"), ("PEEL", "PEEL")]:
-    x = [r["pred_" + ("LIN" if meth == "LIN" else meth)] for r in ph]; y = [r[key] for r in ph]
-    ax[0].scatter(x, y, s=22, marker=MK[meth], color=C[meth], edgecolor="white", linewidth=0.6, label=LBL[meth].split(" (")[0], zorder=3)
-ax[0].set_title("(a) Synthetic reduced LWE (n=64)", loc="left")
+for meth, key, pk in [("LIN", "LIN1", "pred_LIN"), ("SCORE", "SCORE", "pred_SCORE"), ("PEEL", "PEEL", "pred_PEEL")]:
+    x = np.array([r[pk] for r in ph2]); y = np.array([r[key] for r in ph2])
+    lo = np.array([r[key + "_lo"] for r in ph2]); hi = np.array([r[key + "_hi"] for r in ph2])
+    ax[0].errorbar(x, y, yerr=[y - lo, hi - y], fmt=MK[meth], ms=5, color=C[meth], ecolor=C[meth],
+                   elinewidth=0.5, capsize=0, mec="white", mew=0.5, alpha=0.9, label=LBL[meth].split(" (")[0], zorder=3)
+ax[0].set_title("(a) Synthetic reduced LWE (n=64, 100 trials)", loc="left")
 for lab, kx, ky, meth in [("one-step, Gaussian model", "pred_SCORE_hom", "SCORE", "LIN"),
                           ("one-step, Fourier model", "pred_SIN_fourier", "SIN", "SCORE"),
                           ("PEEL, Fourier model", "pred_PEEL_fourier", "PEEL", "PEEL")]:
