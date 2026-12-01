@@ -1,0 +1,41 @@
+[
+ {
+  "w": 10,
+  "raw_samples": 4080,
+  "reduced_samples": 8035,
+  "reuse_factor": 1.97,
+  "bkz_time_s": 78.0,
+  "recovery_time_s": {
+   "SCORE": 0.163,
+   "PEEL": 0.034,
+   "SCORE+CIRC": 0.23
+  },
+  "peak_mem_MB_PEEL": 10.4
+ },
+ {
+  "w": 25,
+  "raw_samples": 4320,
+  "reduced_samples": 8103,
+  "reuse_factor": 1.88,
+  "bkz_time_s": 78.1,
+  "recovery_time_s": {
+   "SCORE": 0.006,
+   "PEEL": 0.034,
+   "SCORE+CIRC": 0.236
+  },
+  "peak_mem_MB_PEEL": 10.4
+ },
+ {
+  "w": 60,
+  "raw_samples": 4400,
+  "reduced_samples": 8127,
+  "reuse_factor": 1.85,
+  "bkz_time_s": 90.8,
+  "recovery_time_s": {
+   "SCORE": 0.005,
+   "PEEL": 0.029,
+   "SCORE+CIRC": 0.251
+  },
+  "peak_mem_MB_PEEL": 10.4
+ }
+]

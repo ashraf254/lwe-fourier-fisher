@@ -1,0 +1,28 @@
+{
+ "w10": {
+  "dcor_mean": 0.11635254070047556,
+  "dcor_max": 0.2498114244635788,
+  "lincorr_mean": 0.015780389124021445,
+  "factorization_rel_err_median": 0.07292043299829003,
+  "n_support_nonzero_rhs": 6
+ },
+ "w25": {
+  "dcor_mean": 0.10791495451366173,
+  "dcor_max": 0.29080219390837725,
+  "lincorr_mean": 0.015882214173025284,
+  "factorization_rel_err_median": 0.7796833032716906,
+  "n_support_nonzero_rhs": 6
+ },
+ "w60": {
+  "dcor_mean": 0.11538632625439846,
+  "dcor_max": 0.3326910156211197,
+  "lincorr_mean": 0.014870439736243152,
+  "factorization_rel_err_median": 3343.8151762316775,
+  "n_support_nonzero_rhs": 6
+ },
+ "block_bootstrap": {
+  "iid_margin_std": 7.366015379710784,
+  "block_margin_std": 7.792153641633389,
+  "effective_sample_fraction": 0.8936145435515772
+ }
+}

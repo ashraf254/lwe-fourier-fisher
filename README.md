@@ -18,3 +18,22 @@ Requirements: python3, numpy, scipy, torch (CPU is fine), matplotlib, fpylll (+ 
 
 Reproduce (order): `python3 exp_phase.py && python3 exp_peel.py && python3 exp_scaling.py && python3 exp_nn.py && python3 exp_bkz.py && python3 exp_bkz_eval.py && python3 exp_cruel.py && python3 make_figures.py`
 Total CPU time on 2 cores: about 1 hour (the transformer baseline dominates).
+
+## Second-revision additions
+| File | Content |
+|---|---|
+| `stats.py` | Clopper–Pearson CIs, Brier score, calibration bins |
+| `exp_phase2.py` | 100-trial calibration grid with CIs -> `res_phase2.json` |
+| `exp_snr.py` | proper Monte-Carlo SNR (R=400) + bootstrap CIs, on-support variance -> `res_snr.json` |
+| `exp_cruel2.py` | 100-trial cruel-bit study with CIs -> `res_cruel2.json` |
+| `exp_ablation.py` | PEEL/CIRC ablations -> `res_ablation.json` |
+| `attacks_ext.py` | STEP-LIN, PEEL ablation variants, ternary data + signed attacks |
+| `exp_ternary.py` | sparse ternary secrets -> `res_ternary.json` |
+| `exp_depend.py` | distance correlation, factorization check, block bootstrap -> `res_depend.json` |
+| `exp_cost.py` | end-to-end cost accounting -> `res_cost.json` |
+| `exp_bkz_ci.py` | BKZ Table-5 rows, 50 trials + CIs -> `res_bkz_ci.json` |
+| `exp_scaling_ci.py`, `exp_scaling_ci256.py` | m* with bootstrap CIs -> `res_scaling_ci*.json` |
+| `test_identities.py` | automated tests of the central identities (`python3 -I test_identities.py`) |
+
+Environment: Python 3.11, numpy, scipy, scikit-learn, torch (CPU), matplotlib, fpylll (+cysignals).
+All experiments use fixed per-trial seeds; raw result JSONs are committed.

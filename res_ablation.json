@@ -1,0 +1,206 @@
+{
+ "peel": [
+  {
+   "sa": 600,
+   "m": 8000,
+   "rho": 0.4414830001588753,
+   "SCORE (no cancellation)": 0.28,
+   "SCORE (no cancellation)__ci": [
+    0.162,
+    0.425
+   ],
+   "STEP-LIN (cancel, linear score)": 0.96,
+   "STEP-LIN (cancel, linear score)__ci": [
+    0.863,
+    0.995
+   ],
+   "PEEL-noReest (cancel, Fisher, no re-est)": 1.0,
+   "PEEL-noReest (cancel, Fisher, no re-est)__ci": [
+    0.929,
+    1.0
+   ],
+   "PEEL (full)": 1.0,
+   "PEEL (full)__ci": [
+    0.929,
+    1.0
+   ]
+  },
+  {
+   "sa": 650,
+   "m": 8000,
+   "rho": 0.4782731027758714,
+   "SCORE (no cancellation)": 0.02,
+   "SCORE (no cancellation)__ci": [
+    0.001,
+    0.106
+   ],
+   "STEP-LIN (cancel, linear score)": 0.6,
+   "STEP-LIN (cancel, linear score)__ci": [
+    0.452,
+    0.736
+   ],
+   "PEEL-noReest (cancel, Fisher, no re-est)": 0.84,
+   "PEEL-noReest (cancel, Fisher, no re-est)__ci": [
+    0.709,
+    0.928
+   ],
+   "PEEL (full)": 0.84,
+   "PEEL (full)__ci": [
+    0.709,
+    0.928
+   ]
+  },
+  {
+   "sa": 700,
+   "m": 8000,
+   "rho": 0.5150632155000036,
+   "SCORE (no cancellation)": 0.0,
+   "SCORE (no cancellation)__ci": [
+    0.0,
+    0.071
+   ],
+   "STEP-LIN (cancel, linear score)": 0.28,
+   "STEP-LIN (cancel, linear score)__ci": [
+    0.162,
+    0.425
+   ],
+   "PEEL-noReest (cancel, Fisher, no re-est)": 0.32,
+   "PEEL-noReest (cancel, Fisher, no re-est)__ci": [
+    0.195,
+    0.467
+   ],
+   "PEEL (full)": 0.32,
+   "PEEL (full)__ci": [
+    0.195,
+    0.467
+   ]
+  },
+  {
+   "sa": 750,
+   "m": 8000,
+   "rho": 0.5518533363098508,
+   "SCORE (no cancellation)": 0.0,
+   "SCORE (no cancellation)__ci": [
+    0.0,
+    0.071
+   ],
+   "STEP-LIN (cancel, linear score)": 0.04,
+   "STEP-LIN (cancel, linear score)__ci": [
+    0.005,
+    0.137
+   ],
+   "PEEL-noReest (cancel, Fisher, no re-est)": 0.08,
+   "PEEL-noReest (cancel, Fisher, no re-est)__ci": [
+    0.022,
+    0.192
+   ],
+   "PEEL (full)": 0.08,
+   "PEEL (full)__ci": [
+    0.022,
+    0.192
+   ]
+  }
+ ],
+ "circ": [
+  {
+   "sa": 600,
+   "m": 8000,
+   "rho": 0.4414830001588753,
+   "CIRC rand-init, no-anneal, 100 steps": 1.0,
+   "CIRC rand-init, no-anneal, 100 steps__ci": [
+    0.929,
+    1.0
+   ],
+   "CIRC rand-init, anneal, 400 steps": 1.0,
+   "CIRC rand-init, anneal, 400 steps__ci": [
+    0.929,
+    1.0
+   ],
+   "CIRC score-init, no-anneal, 400 steps": 1.0,
+   "CIRC score-init, no-anneal, 400 steps__ci": [
+    0.929,
+    1.0
+   ],
+   "CIRC (full: score-init, anneal, 400)": 1.0,
+   "CIRC (full: score-init, anneal, 400)__ci": [
+    0.929,
+    1.0
+   ]
+  },
+  {
+   "sa": 650,
+   "m": 8000,
+   "rho": 0.4782731027758714,
+   "CIRC rand-init, no-anneal, 100 steps": 1.0,
+   "CIRC rand-init, no-anneal, 100 steps__ci": [
+    0.929,
+    1.0
+   ],
+   "CIRC rand-init, anneal, 400 steps": 1.0,
+   "CIRC rand-init, anneal, 400 steps__ci": [
+    0.929,
+    1.0
+   ],
+   "CIRC score-init, no-anneal, 400 steps": 0.72,
+   "CIRC score-init, no-anneal, 400 steps__ci": [
+    0.575,
+    0.838
+   ],
+   "CIRC (full: score-init, anneal, 400)": 1.0,
+   "CIRC (full: score-init, anneal, 400)__ci": [
+    0.929,
+    1.0
+   ]
+  },
+  {
+   "sa": 700,
+   "m": 8000,
+   "rho": 0.5150632155000036,
+   "CIRC rand-init, no-anneal, 100 steps": 1.0,
+   "CIRC rand-init, no-anneal, 100 steps__ci": [
+    0.929,
+    1.0
+   ],
+   "CIRC rand-init, anneal, 400 steps": 0.82,
+   "CIRC rand-init, anneal, 400 steps__ci": [
+    0.686,
+    0.914
+   ],
+   "CIRC score-init, no-anneal, 400 steps": 0.12,
+   "CIRC score-init, no-anneal, 400 steps__ci": [
+    0.045,
+    0.243
+   ],
+   "CIRC (full: score-init, anneal, 400)": 0.82,
+   "CIRC (full: score-init, anneal, 400)__ci": [
+    0.686,
+    0.914
+   ]
+  },
+  {
+   "sa": 750,
+   "m": 8000,
+   "rho": 0.5518533363098508,
+   "CIRC rand-init, no-anneal, 100 steps": 0.56,
+   "CIRC rand-init, no-anneal, 100 steps__ci": [
+    0.413,
+    0.7
+   ],
+   "CIRC rand-init, anneal, 400 steps": 0.42,
+   "CIRC rand-init, anneal, 400 steps__ci": [
+    0.282,
+    0.568
+   ],
+   "CIRC score-init, no-anneal, 400 steps": 0.0,
+   "CIRC score-init, no-anneal, 400 steps__ci": [
+    0.0,
+    0.071
+   ],
+   "CIRC (full: score-init, anneal, 400)": 0.32,
+   "CIRC (full: score-init, anneal, 400)__ci": [
+    0.195,
+    0.467
+   ]
+  }
+ ]
+}
