@@ -1,0 +1,119 @@
+[
+ {
+  "method": "MLP",
+  "sa": 400,
+  "m": 2000,
+  "trials": 5,
+  "success": 1.0,
+  "median_rank": 5.0,
+  "sec_per_run": 10.428056335449218
+ },
+ {
+  "method": "MLP",
+  "sa": 400,
+  "m": 8000,
+  "trials": 5,
+  "success": 1.0,
+  "median_rank": 5.0,
+  "sec_per_run": 20.64868507385254
+ },
+ {
+  "method": "MLP",
+  "sa": 500,
+  "m": 2000,
+  "trials": 5,
+  "success": 1.0,
+  "median_rank": 5.0,
+  "sec_per_run": 6.874254989624023
+ },
+ {
+  "method": "MLP",
+  "sa": 500,
+  "m": 8000,
+  "trials": 5,
+  "success": 1.0,
+  "median_rank": 5.0,
+  "sec_per_run": 2.0114372253417967
+ },
+ {
+  "method": "MLP",
+  "sa": 600,
+  "m": 2000,
+  "trials": 5,
+  "success": 0.4,
+  "median_rank": 13.0,
+  "sec_per_run": 0.5975284576416016
+ },
+ {
+  "method": "MLP",
+  "sa": 600,
+  "m": 8000,
+  "trials": 5,
+  "success": 1.0,
+  "median_rank": 5.0,
+  "sec_per_run": 2.0442880630493163
+ },
+ {
+  "method": "MLP",
+  "sa": 650,
+  "m": 2000,
+  "trials": 5,
+  "success": 0.0,
+  "median_rank": 57.0,
+  "sec_per_run": 0.6131807804107666
+ },
+ {
+  "method": "MLP",
+  "sa": 650,
+  "m": 8000,
+  "trials": 5,
+  "success": 0.8,
+  "median_rank": 5.0,
+  "sec_per_run": 2.1340495109558106
+ },
+ {
+  "method": "MLP",
+  "sa": 700,
+  "m": 2000,
+  "trials": 5,
+  "success": 0.0,
+  "median_rank": 53.0,
+  "sec_per_run": 0.7195645332336426
+ },
+ {
+  "method": "MLP",
+  "sa": 700,
+  "m": 8000,
+  "trials": 5,
+  "success": 0.2,
+  "median_rank": 55.0,
+  "sec_per_run": 2.0958714962005613
+ },
+ {
+  "method": "TRF",
+  "sa": 300,
+  "m": 4000,
+  "trials": 3,
+  "success": 0.6666666666666666,
+  "median_rank": 5.0,
+  "sec_per_run": 107.12801170349121
+ },
+ {
+  "method": "TRF",
+  "sa": 400,
+  "m": 4000,
+  "trials": 3,
+  "success": 0.6666666666666666,
+  "median_rank": 5.0,
+  "sec_per_run": 70.54748702049255
+ },
+ {
+  "method": "TRF",
+  "sa": 500,
+  "m": 4000,
+  "trials": 3,
+  "success": 0.3333333333333333,
+  "median_rank": 7.0,
+  "sec_per_run": 60.893017053604126
+ }
+]
