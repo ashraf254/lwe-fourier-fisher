@@ -71,7 +71,7 @@ rhos = np.linspace(0.15, 0.7, 60); q = 3329; n, h = 64, 6
 cn = (np.sqrt(2 * np.log(n - h)) + np.sqrt(2 * np.log(h))) ** 2
 exact = [cn / ((r * q) ** 2 / h * moments(q, r * q)["SCORE"][0]) for r in rhos]
 asym = [cn * h * np.exp(4 * np.pi ** 2 * r ** 2) / (8 * np.pi ** 2 * r ** 2) for r in rhos]
-ax[1].plot(rhos, exact, color=C["SCORE"], label="exact Fisher bound")
+ax[1].plot(rhos, exact, color=C["SCORE"], label="Fisher-information m*")
 ax[1].plot(rhos, asym, color="#999999", ls="--", lw=1.2, label=r"$c_n h\,e^{4\pi^2\rho^2}/(8\pi^2\rho^2)$")
 ax[1].axvline(0.5, color="#666666", lw=1, ls=":"); ax[1].text(0.505, 2e2, "VERDE\nthreshold", fontsize=7.5, color="#666666")
 ax[1].set_yscale("log"); ax[1].set_xlabel("ρ"); ax[1].set_ylabel("predicted m* (n=64, h=6)")
