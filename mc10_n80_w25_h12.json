@@ -1,0 +1,48 @@
+{
+ "n": 80,
+ "w": 25,
+ "beta": 20,
+ "h": 12,
+ "m": 8000,
+ "trials": 15,
+ "budget_s": 120,
+ "sigma_a": 512.0095745284311,
+ "sigma_e": 329.2411413204376,
+ "partial": false,
+ "SCORE": 0.0,
+ "SCORE_ci": [
+  0.0,
+  0.22
+ ],
+ "SCORE_sec": 0.01,
+ "STEP-LIN": 0.0,
+ "STEP-LIN_ci": [
+  0.0,
+  0.22
+ ],
+ "STEP-LIN_sec": 0.06,
+ "PEEL": 0.0,
+ "PEEL_ci": [
+  0.0,
+  0.22
+ ],
+ "PEEL_sec": 0.11,
+ "CIRC": 0.0,
+ "CIRC_ci": [
+  0.0,
+  0.22
+ ],
+ "CIRC_sec": 0.26,
+ "MLP": 0.0,
+ "MLP_ci": [
+  0.0,
+  0.22
+ ],
+ "MLP_sec": 120.11,
+ "TRF": 0.0,
+ "TRF_ci": [
+  0.0,
+  0.22
+ ],
+ "TRF_sec": 157.35
+}

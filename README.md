@@ -37,3 +37,11 @@ Total CPU time on 2 cores: about 1 hour (the transformer baseline dominates).
 
 Environment: Python 3.11, numpy, scipy, scikit-learn, torch (CPU), matplotlib, fpylll (+cysignals).
 All experiments use fixed per-trial seeds; raw result JSONs are committed.
+
+## GPU common-budget comparison (MC10) and larger dimensions (MC11)
+| File | Content |
+|---|---|
+| `kaggle_experiments.ipynb` | resumable Kaggle GPU notebook: common-budget neural vs classical, larger n, ternary |
+| `mc10_n80_w*_h*.json` | MC10 results: SCORE/STEP-LIN/PEEL/CIRC/MLP/transformer at a matched 120s GPU budget |
+| `res_mc11_large.json` | synthetic reduced LWE at n=512,1024 with theory prediction |
+| `res_mc11_tern128.json` | ternary secrets at n=128 |
